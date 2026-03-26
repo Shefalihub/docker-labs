@@ -1,0 +1,19 @@
+# Java
+target/
+*.class
+
+# Node
+node_modules/
+dist/
+
+# Env files
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Docker
+*.tar
